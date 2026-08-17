@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T15:40:00Z",
+  "_captured_run_id": "r_239c4f9511e644a5b2f7e2869f05a7fb",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.dbproteins (12 rows, 4 columns).",
+    "NOTE: Wrote work.sars_cov_2_proteins (4 rows, 2 columns).",
+    "NOTE: Wrote edges_drugbank_drug_protein (12 rows, 3 columns).",
+    "NOTE: Wrote edges_cov2_disease_protein (4 rows, 3 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

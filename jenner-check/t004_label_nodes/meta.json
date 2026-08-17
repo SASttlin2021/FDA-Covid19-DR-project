@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_label_nodes",
+  "source_file": "sas/macros/label_nodes.sas",
+  "source_blob_sha": "096e8a74d5b74546da3f4dd1c05b9a95330c7603",
+  "source_commit": "3eb285b762fc31e877e1f16dca4022280174aedc",
+  "notes": "label_nodes macro merges a t-SNE embedding table with the drug candidate/truth table from sas/main.sas and assigns a four-way class label (Before / Candidate and After / Candidate and Not After / Not Candidate and After / Not Candidate and Not After) per drug node. CAS wrapper (caslib private, proc delete + promote=yes round-trip) removed; varchar(*) swapped for classic-SAS $200. Called with mock embedding + candidate tables shaped like network2_embeddings and casuser.all_drug_candidates."
+}
