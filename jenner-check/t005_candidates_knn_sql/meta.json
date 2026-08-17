@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_candidates_knn_sql",
+  "source_file": "sas/macros/candidates_knn.sas",
+  "source_blob_sha": "a6cb042aecc985633d290c54a74b14ac1a7cbf4d",
+  "source_commit": "3eb285b762fc31e877e1f16dca4022280174aedc",
+  "notes": "Trailing PROC SQL block of candidates_knn.sas: translates fastknn node ids back to drug names, counts neighbor-appearance 'strength', and produces the final ranked candidate list. The CAS-only proc fastknn/proc fastclus computation upstream of this block is out of scope; the block itself is run unmodified against a mock nearest_neighbors table shaped like the fastknn/fastclus output it normally consumes, plus mock fastknn_data/drugs tables. Trailing DATA step varchar(*) swapped for classic-SAS $200 (name shortened to net2candidates, matching main.sas's repo.net2candidates)."
+}

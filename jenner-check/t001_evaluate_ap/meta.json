@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_evaluate_ap",
+  "source_file": "sas/macros/evaluate_ap.sas",
+  "source_blob_sha": "14188b00315929ad58ed95ddf142887f8ff8e81e",
+  "source_commit": "3eb285b762fc31e877e1f16dca4022280174aedc",
+  "notes": "evaluate_ap macro computes average precision for ranked drug-repurposing candidates vs a clinical-trial truth set; CAS wrapper (caslib private, sessref=) stripped since the DATA step / PROC SQL / running-AP logic is plain classic SAS, called here with mock candidate/truth tables shaped like repo.net4candidates_ranked and casuser.all_clinical_trial_drugs from sas/main.sas."
+}

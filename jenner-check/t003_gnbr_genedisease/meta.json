@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_gnbr_genedisease",
+  "source_file": "sas/gnbr_small.sas",
+  "source_blob_sha": "caf13fa5071512bd4f566bdf2d35f29471ac7d29",
+  "source_commit": "3eb285b762fc31e877e1f16dca4022280174aedc",
+  "notes": "gnbr_small.sas preps Gene-Disease relationships from the GNBR corpus: var1..varN -> named-column rename, lowcase(DependencyPath) cleanup, then a join on DependencyPath. CAS load (proc casutil) replaced with inline tab-delimited datalines matching the real GNBR column layout; the closing proc fedsql join replaced with proc sql (same join, non-CAS dialect). Every rename/drop/lowcase() line is copied verbatim from the original script."
+}

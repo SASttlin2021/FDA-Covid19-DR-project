@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T15:55:00Z",
+  "_captured_run_id": "r_c5d2c3fe6d684b3e95aead58af1fd41f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote network2_embeddings (6 rows, 4 columns).",
+    "NOTE: Wrote all_drug_candidates (6 rows, 4 columns).",
+    "NOTE: Wrote network2_embeddings (6 rows, 7 columns).",
+    "NOTE: PROC PRINT completed: 6 observations printed, 7 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

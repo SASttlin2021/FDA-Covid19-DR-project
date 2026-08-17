@@ -1,0 +1,23 @@
+
+  Obs  source          head            tail
+-----  ------  ------------  --------------
+    1       1  drug:DB12010  protein:O60674
+    2       1  drug:DB00415  protein:P46059
+    3       1  drug:DB11611  protein:O94956
+    4       1  drug:DB00114  protein:O15270
+    5       1  drug:DB11613  protein:P20813
+    6       1  drug:DB12010  protein:O95835
+    7       1  drug:DB00415  protein:P46059
+    8       1  drug:DB00114  protein:P19113
+    9       1  drug:DB00415  protein:P53985
+   10       1  drug:DB11613  protein:Q9Y6L6
+   11       1  drug:DB12010  protein:P29376
+   12       1  drug:DB00091  protein:P30405
+
+  Obs  source             head            tail
+-----  ------  ---------------  --------------
+    1       3  MESH:D000086402  protein:Q9Y6C9
+    2       3  MESH:D000086402  protein:O60762
+    3       3  MESH:D000086402  protein:P0DTD1
+    4       3  MESH:D000086402  protein:Q9BQE3
+

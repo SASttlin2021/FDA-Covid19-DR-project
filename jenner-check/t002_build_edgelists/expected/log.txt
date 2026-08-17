@@ -1,0 +1,41 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.dbproteins
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote work.dbproteins (12 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.sars_cov_2_proteins
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote work.sars_cov_2_proteins (4 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA edges_drugbank_drug_protein
+
+
+NOTE: Read 12 rows from work.dbproteins.
+NOTE: Wrote edges_drugbank_drug_protein (12 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA edges_cov2_disease_protein
+
+
+NOTE: Read 4 rows from work.sars_cov_2_proteins.
+NOTE: Wrote edges_cov2_disease_protein (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=edges_drugbank_drug_protein
+
+NOTE: PROC PRINT completed: 12 observations printed, 3 variables
+NOTE: PROC PRINT data=edges_cov2_disease_protein
+
+NOTE: PROC PRINT completed: 4 observations printed, 3 variables

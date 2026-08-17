@@ -1,0 +1,8 @@
+
+  Obs           drug  drugbank_id
+-----  -------------  -----------
+    1  Cefaclor       DB00290
+    2  Ribavirin      DB00811
+    3  Methotrexate   DB00563
+    4  Mycophenolate  DB00688
+

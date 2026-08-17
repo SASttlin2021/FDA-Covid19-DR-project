@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_build_edgelists",
+  "source_file": "sas/main.sas",
+  "source_blob_sha": "dc51ee784f9b1ea2b4790f414724043c829fae7d",
+  "source_commit": "3eb285b762fc31e877e1f16dca4022280174aedc",
+  "notes": "Two edge-building DATA steps from the 'Load Data' section of main.sas (edges_drugbank_drug_protein, edges_cov2_disease_protein), which use cat()/scan()-style string logic to build a drug-protein-disease knowledge graph edgelist. CAS wrapper (libname repo cas caslib=..., sessref=) stripped; length head/tail changed from CAS-only varchar(*) to classic-SAS $200; run against a 12-row sample of this repo's own data/repositioning/dbProteins.csv (public DrugBank annotations) plus a small mock sars_cov_2_proteins table shaped like the AP-MS interactome data the script reads."
+}

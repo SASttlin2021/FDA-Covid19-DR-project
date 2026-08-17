@@ -1,0 +1,10 @@
+
+  Obs                        class  drugbank_id     x     y  before  after  net2
+-----  ---------------------------  -----------  ----  ----  ------  -----  ----
+    1  Before                       DB00290      -3.1   2.4       1      0     0
+    2  Before                       DB00563       1.8  -0.6       1      0     1
+    3  Candidate and Not After      DB00688       0.4   4.2       0      0     1
+    4  Candidate and After          DB00811      -2.7  -1.9       0      1     1
+    5  Not Candidate and After      DB01234       3.3   1.1       0      1     0
+    6  Not Candidate and Not After  DB14761      -0.9  -3.5       0      0     0
+
